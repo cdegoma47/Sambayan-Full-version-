@@ -1,0 +1,11 @@
+import { Stack } from 'expo-router';
+
+export default function AppShellLayout() {
+  return (
+    <Stack>
+      <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
+      <Stack.Screen name="select-barangay" options={{ title: 'Select Barangay' }} />
+      <Stack.Screen name="weather/index" options={{ title: 'Weather & Safety' }} />
+    </Stack>
+  );
+}

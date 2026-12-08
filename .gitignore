@@ -1,43 +1,73 @@
 # Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
 
-# dependencies
+# Dependencies
 node_modules/
+.pnp
+.pnp.js
 
-# Expo
+# Expo & Continuous Native Generation (CNG)
 .expo/
+.expo-shared/
 dist/
 web-build/
 expo-env.d.ts
+/ios
+/android
 
-# Native
+# Native build artifacts & signing credentials
 .kotlin/
 *.orig.*
 *.jks
+*.keystore
 *.p8
 *.p12
 *.key
+*.pem
 *.mobileprovision
+*.apk
+*.aab
+*.ipa
+credentials.json
+google-services.json
+GoogleService-Info.plist
 
-# Metro
+# Environment variables & secrets (keep .env.example committed)
+.env
+.env.local
+.env.*.local
+.env.development
+.env.staging
+.env.production
+!.env.example
+
+# Metro & bundler caches
 .metro-health-check*
+.metro-cache/
 
-# debug
+# TypeScript, ESLint & test outputs
+*.tsbuildinfo
+.eslintcache
+coverage/
+
+# Debug & package manager logs
 npm-debug.*
 yarn-debug.*
 yarn-error.*
+pnpm-debug.*
+*.log
 
-# macOS
+# Local backend / Supabase CLI scratch (if used)
+supabase/.branches
+supabase/.temp
+
+# OS & editor files
 .DS_Store
-*.pem
+Thumbs.db
+Desktop.ini
+.idea/
+*.swp
+*.swo
+*~
 
-# local env files
-.env*.local
-
-# typescript
-*.tsbuildinfo
-
-example
-
-# generated native folders
-/ios
-/android
+# Misc
+example/
